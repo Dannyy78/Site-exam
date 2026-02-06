@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon site (offline)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">TonLogo</a>
+    <nav class="nav" id="nav">
+      <a href="#services">Services</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Ton titre principal</h1>
+        <p>Phrase courte: ce que tu fais + bénéfice.</p>
+        <div class="row">
+          <a class="btn" href="#contact">Me contacter</a>
+          <a class="btn ghost" href="#projets">Voir projets</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid">
+          <article class="card"><h3>Service 1</h3><p>Texte.</p></article>
+          <article class="card"><h3>Service 2</h3><p>Texte.</p></article>
+          <article class="card"><h3>Service 3</h3><p>Texte.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="section alt">
+      <div class="container">
+        <h2>Projets</h2>
+        <div class="grid">
+          <article class="card"><h3>Projet A</h3><p>Texte.</p></article>
+          <article class="card"><h3>Projet B</h3><p>Texte.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="form" onsubmit="return false;">
+          <input placeholder="Nom" />
+          <input placeholder="Email" type="email" />
+          <textarea rows="5" placeholder="Message"></textarea>
+          <button class="btn" type="submit">Envoyer</button>
+          <p class="hint">Offline: ce formulaire ne peut pas envoyer d’email sans backend.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year"></span> TonNom</small>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
